@@ -10,7 +10,7 @@ Where `[backend]` is replaced by the backend of your choice.
 ## Live
 The Live class only requires to be instantiated and added as a child to the current container.
 
-It requires one parameter, which is the path to the file you wish to live preview while your editing it:
+It requires one parameter, which is the path to the file you wish to live preview while you're editing it:
 
     import hxlive.openfl.Live;
     import openfl.display.Sprite;
