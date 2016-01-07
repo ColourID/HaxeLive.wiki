@@ -8,10 +8,10 @@ To get it running, you can use what already exists in the repository by building
 
 ## Contents
 
- 1. The Basic JSON Structure
- 2. Requiring other files
- 3. Positioning, Alignment and Flow
- 4. Coding your Game with HaxeLive
+ 1. [The Basic JSON Structure](https://github.com/tienery/HaxeLive/wiki/The-Basic-JSON-Structure)
+ 2. [Requiring other files](https://github.com/tienery/HaxeLive/wiki/Requiring-other-files)
+ 3. [Positioning, Alignment and Flow](https://github.com/tienery/HaxeLive/wiki/Positioning,-Alignment-and-Flow)
+ 4. [Coding your Game with HaxeLive](https://github.com/tienery/HaxeLive/wiki/Coding-your-Game-with-HaxeLive)
 
 ## Backend-specific Features
 
