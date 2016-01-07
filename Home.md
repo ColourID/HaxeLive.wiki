@@ -17,7 +17,7 @@ To get it running, you can use what already exists in the repository by building
 
 ### OpenFL
 
- 1. Text
+ 1. [Text](https://github.com/tienery/HaxeLive/wiki/Text-(OpenFL))
  2. Simple Button's
  3. Bitmap's
  4. Sprite's
