@@ -10,3 +10,6 @@ Optional. The source file displaying the `overState` for the button.
 
 ## `downStateSource`
 Optional. The source file displaying the `downState` for the button.
+
+## `hitTestSource`
+Optional. The source file displaying the `hitTestState` for the button.
