@@ -5,6 +5,6 @@
  5. Backend-Specific Features
    1. OpenFL
      1. [Text](https://github.com/tienery/HaxeLive/wiki/Text-(OpenFL))
-     2. Simple Button's
-     3. Bitmap's
-     4. Sprite's
+     2. [Simple Button's](https://github.com/tienery/HaxeLive/wiki/Simple-Button's)
+     3. [Bitmap's](https://github.com/tienery/HaxeLive/wiki/Bitmap's-(OpenFL))
+     4. [Sprite's](https://github.com/tienery/HaxeLive/wiki/Sprite's-(OpenFL))
