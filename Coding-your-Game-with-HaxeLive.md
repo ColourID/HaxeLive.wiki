@@ -2,17 +2,17 @@ HaxeLive comes with certain API features that makes it easy build user interface
 
 To make life simple, you should only need to know two classes:
 
-  1. `hxlive.[backend].Live`
-  2. and `hxlive.[backend].SceneGen`
+  1. `hxlive.Live`
+  2. and `hxlive.SceneGen`
 
-Where `[backend]` is replaced by the backend of your choice.
+These are `typedef`'s that point to the backend that you're building on.
 
 ## Live
 The Live class only requires to be instantiated and added as a child to the current container.
 
 It requires one parameter, which is the path to the file you wish to live preview while you're editing it:
 
-    import hxlive.openfl.Live;
+    import hxlive.Live;
     import openfl.display.Sprite;
 
     class Main extends Sprite
