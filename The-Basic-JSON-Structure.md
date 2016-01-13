@@ -13,3 +13,6 @@ This is optional, but maps the generated scene for later use in other JSON files
 
 ### `requires`
 This is optional, and is an array of files that the current JSON file requires because the current file contains types created in another file. In the repository, an example of this can be found in `assets/info/MyBase.json` which requires `test.json` to use the `MyCustomSprite` type.
+
+### `theme`
+This is optional, and is a single reference to a file that represents the appearance for objects that reference them.
