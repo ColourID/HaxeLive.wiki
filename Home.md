@@ -12,6 +12,7 @@ To get it running, you can use what already exists in the repository by building
  2. [Requiring other files](https://github.com/tienery/HaxeLive/wiki/Requiring-other-files)
  3. [Positioning, Alignment and Flow](https://github.com/tienery/HaxeLive/wiki/Positioning,-Alignment-and-Flow)
  4. [Coding your Game with HaxeLive](https://github.com/tienery/HaxeLive/wiki/Coding-your-Game-with-HaxeLive)
+ 5. [Adding and Using Themes](https://github.com/ColourID/HaxeLive/wiki/Adding-and-Using-Themes)
 
 ## Backend-specific Features
 
