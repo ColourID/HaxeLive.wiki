@@ -3,11 +3,11 @@ Almost every object (except for the root container) supports alignment and locat
 ## Flow
 Flow is only available with containers. In the OpenFL backend, this is a Sprite. Flow and padding can also be set in the root container, which will override the locations of all the `contents`. Example:
 
-   {
-       "instanceType": "Menu",
-       "flow": 0,
-       "padding": 2
-   }
+    {
+        "instanceType": "Menu",
+        "flow": 0,
+        "padding": 2
+    }
 
 The `flow` field is what you set to enable flow. Valid values are:
 
