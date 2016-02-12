@@ -18,3 +18,13 @@ Secondly, some Alignment options don't exist for hxWidgets. All `screen` alignme
 Themes are not included with the hxWidgets backend, and may not be necessary either.
 
 Except for item types, everything else is still the same.
+
+There are fewer steps to create a project with HaxeLive using the hxWidgets backend:
+
+    import hxlive.Live;
+
+    class Main {
+        public static function main() {
+            new Live("info/config.json");
+        }
+    }
