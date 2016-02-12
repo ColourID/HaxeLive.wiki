@@ -20,7 +20,7 @@ Location can be in the fields `x` and `y`, but you can also use alignment to aid
 ### Static alignment
 What we mean by static alignment is that the object will be aligned to the left, right, top, bottom or center of its parent, without flow or relativity.
 
-To use this form of alignment, you can use the following integer values using the `align` field:
+To use this form of alignment, you can use the following integer values using the `align` field. The negative values are not available on the hxWidgets backend.
 
     -1 - Aligns the object to the left of the screen client itself, instead of its parent. If the parent is the game screen, using this or the default alignment values will make no difference.
     -2 - Aligns the object to the top of the screen client itself, instead of its parent. If the parent is the game screen, using this or the default alignment values will make no difference.
@@ -35,7 +35,7 @@ To use this form of alignment, you can use the following integer values using th
     6 - Centers the object only horizontally.
 
 ### Relative Alignment
-Relative alignment is the idea that an object can align relative from another object. This is where naming your objects comes important, since this is required by the generator to find the object you want to align to.
+Relative alignment is the idea that an object can align relative from another object. This is where naming your objects comes important, since this is required by the generator to find the object you want to align to. On the hxWidgets backend, the `id` field is used instead of `name`, which is an integer value.
 
 Again, this requires the `align` field, but instead of an integer, it is an object containing three more fields:
 
