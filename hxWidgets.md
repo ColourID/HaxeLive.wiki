@@ -15,4 +15,6 @@ However, it is still good practice to use the `name` field, and it will eventual
 
 Secondly, some Alignment options don't exist for hxWidgets. All `screen` alignment options have been removed.
 
+Themes are not included with the hxWidgets backend, and may not be necessary either.
+
 Except for item types, everything else is still the same.
